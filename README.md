@@ -1,16 +1,34 @@
 ## Hi there 👋
 
-<!--
-**parekhkrish002-star/parekhkrish002-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey there 👋
 
-Here are some ideas to get you started:
+I'm a B.Tech Information Technology student passionate about software development and exploring new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building projects, solving problems, and turning ideas into real-world applications.
+
+I'm particularly interested in Full-Stack Development, Artificial Intelligence, Machine Learning, and Cybersecurity.
+
+## 🛠️ Tools & Technologies
+
+- **Frontend:** React, JavaScript, TypeScript, HTML, CSS, Tailwind CSS
+- **Backend:** Python, Node.js, Express.js
+- **Database:** MongoDB
+- **Tools:** Git, GitHub, VS Code, Figma
+
+## 🚀 What I'm Currently Working On
+
+- Building full-stack web applications.
+- Exploring AI and Machine Learning.
+- Learning about Cybersecurity and Network Security.
+- Improving my problem-solving and development skills.
+
+## 👨‍💻 A Bit About Me
+
+- 🎓 B.Tech IT Student
+- 🎨 Interested in UI/UX Design and Figma
+- 🚀 Love learning new technologies and building creative projects.
+
+
+---
+
+*Building, learning, and improving one project at a time. 🚀*
