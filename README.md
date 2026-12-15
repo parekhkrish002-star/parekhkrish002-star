@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hey there 👋
 
 I'm a B.Tech Information Technology student passionate about software development and exploring new technologies.
